@@ -1,0 +1,17 @@
+[project]
+name = "api-log-detective-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pooja-128", email = "kadampooja0107@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+api-log-detective-agent = "api_log_detective_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"

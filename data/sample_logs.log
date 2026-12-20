@@ -1,0 +1,8 @@
+2026-12-20 08:00:01 INFO /api/login User login successful
+2026-12-20 08:01:15 ERROR /api/payment Database connection failed
+2026-12-20 08:02:10 WARNING /api/register Slow response detected
+2026-12-20 08:03:20 ERROR /api/payment Connection timeout
+2026-12-20 08:04:05 INFO /api/profile Profile fetched successfully
+2026-12-20 08:05:30 ERROR /api/login Authentication service unavailable
+2026-12-20 08:06:10 INFO /api/payment Payment request received
+2026-12-20 08:07:15 ERROR /api/payment Database connection failed
